@@ -1,1 +1,2 @@
-* Customize each start location - Example: Dirt patch for Plant mutants (and in basic science bunker)
+* Customize each start location - Example: Dirt patch for Plant mutants, webs in Spider bunker, etc
+* Randomize extra bunker spawns
